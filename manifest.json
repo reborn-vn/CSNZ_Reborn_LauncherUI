@@ -11,7 +11,7 @@
     "DownloadLinkFile":  "linkdownload.txt",
     "Donate":  {
                    "path":  "donate/donate.jpg",
-                   "sha256":  "c27a93eaaaea8f6bfb7a43aabb85d32ad64e7d8f3010088dc2a9facb44f428fd",
-                   "size":  571416
+                   "sha256":  "3bacc02bd3d740051fd262e9c4ecab27feaba106412b30c522e71d8b2e26d911",
+                   "size":  640219
                }
 }
